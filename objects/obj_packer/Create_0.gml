@@ -28,4 +28,5 @@ sprites = [
     spr_card_trumpeter_swan_50
 ];
 
-atlas = pack_sprites_v1(sprites);
+atlas_info = pack_sprites_v2(sprites);
+atlas = atlas_info.atlas;

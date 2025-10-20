@@ -25,6 +25,7 @@
     {"id":{"name":"obj_packer","path":"objects/obj_packer/obj_packer.yy",},},
     {"id":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
     {"id":{"name":"pack_sprites_v1","path":"scripts/pack_sprites_v1/pack_sprites_v1.yy",},},
+    {"id":{"name":"pack_sprites_v2","path":"scripts/pack_sprites_v2/pack_sprites_v2.yy",},},
     {"id":{"name":"spr_bush","path":"sprites/spr_bush/spr_bush.yy",},},
     {"id":{"name":"spr_card_emu_50","path":"sprites/spr_card_emu_50/spr_card_emu_50.yy",},},
     {"id":{"name":"spr_card_emu_gray","path":"sprites/spr_card_emu_gray/spr_card_emu_gray.yy",},},

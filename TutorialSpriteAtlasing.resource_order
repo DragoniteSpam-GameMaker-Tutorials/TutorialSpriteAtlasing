@@ -6,6 +6,7 @@
   "ResourceOrderSettings":[
     {"name":"obj_packer","order":28,"path":"objects/obj_packer/obj_packer.yy",},
     {"name":"pack_sprites_v1","order":47,"path":"scripts/pack_sprites_v1/pack_sprites_v1.yy",},
+    {"name":"pack_sprites_v2","order":48,"path":"scripts/pack_sprites_v2/pack_sprites_v2.yy",},
     {"name":"spr_card_emu_50","order":1,"path":"sprites/spr_card_emu_50/spr_card_emu_50.yy",},
     {"name":"spr_card_emu_gray","order":2,"path":"sprites/spr_card_emu_gray/spr_card_emu_gray.yy",},
     {"name":"spr_card_hummingbird_50","order":4,"path":"sprites/spr_card_hummingbird_50/spr_card_hummingbird_50.yy",},
